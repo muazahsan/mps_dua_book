@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "sleeping",
+  "ageTier": "3-5",
+  "category": "bedtime",
+  "title": {
+    "ur": [{ "type": "ur", "text": "سوتے وقت پڑھنے کی دُعا" }],
+    "en": "Before Sleeping"
+  },
+  "arabic": "اللّٰهُمَّ بِاسْمِكَ أَمُوتُ وَأَحْيَا",
+  "transliteration": "Al-la-hum-ma bis-mi-ka a-mu-tu wa ah-ya",
+  "translation": {
+    "ur": [{ "type": "ur", "text": "اے اللہ! میں تیرے ہی نام سے مرتا ہوں اور جیتا ہوں / مرتی ہوں اور جیتی ہوں۔" }],
+    "en": "O Allah! In Your name I die (sleep) and I live (wake up)."
+  },
+  "reference": {
+    "ur": "(بخاری، حدیث 6325)",
+    "en": "(Sahih al-Bukhari, Hadith 6325)"
+  }
+}

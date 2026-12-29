@@ -1,0 +1,19 @@
+/* Local bundled fonts — zero external CDN requests */
+
+@font-face {
+  font-family: 'Al Qalam Quran Majeed 1';
+  src: url('/fonts/al-qalam-quran-majeed-1.woff2') format('woff2');
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: block;
+}
+
+@font-face {
+  font-family: 'Urdu Khat-e-Naqsh Nastalique';
+  src: local('Urdu Khat-e-Naqsh'),
+       local('Urdu Khat-e-Naqsh Nastalique'),
+       url('/fonts/MehrNastaleeq.ttf') format('truetype');
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: block;
+}

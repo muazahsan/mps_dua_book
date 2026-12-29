@@ -1,0 +1,860 @@
+/* Locked A4 RTL Print Stylesheet — zero per-dua CSS overrides */
+
+@page {
+  size: A4 portrait;
+  margin: 0;
+}
+
+:root {
+  --font-arabic: 'Al Qalam Quran Majeed 1', serif;
+  --font-urdu: 'Urdu Khat-e-Naqsh Nastalique', serif;
+  --font-latin: 'Segoe UI', 'DejaVu Sans', system-ui, -apple-system, sans-serif;
+
+  --ink-dark: #1e2438;
+  --ink-muted: #4b5568;
+  --paper: #ffffff;
+  --cream: #fffdf8;
+  --border-soft: #e2e6f0;
+
+  --theme-main: #e67e22;
+  --theme-dark: #9a3412;
+  --theme-soft: #fff7ed;
+  --theme-mid: #fed7aa;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  direction: rtl;
+  font-family: var(--font-urdu);
+  color: var(--ink-dark);
+  background: #dfe5f0;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+.font-arabic {
+  font-family: var(--font-arabic);
+  font-synthesis-weight: none;
+  overflow: visible;
+}
+
+.font-arabic-inline {
+  font-family: var(--font-arabic);
+  font-size: 1.08em;
+  font-weight: 400;
+  font-synthesis-weight: none;
+  padding: 0 2px;
+}
+
+.font-urdu {
+  font-family: var(--font-urdu);
+  line-height: 1.9;
+  word-spacing: 0.05em;
+  letter-spacing: 0;
+  font-synthesis-weight: none;
+  overflow: visible;
+}
+
+.font-latin {
+  font-family: var(--font-latin);
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+/* Book shell (screen preview shows sheets separated) */
+.book {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12mm;
+  padding: 12mm 0;
+}
+
+/* Exact A4 page with RTL facing-spread gutters */
+.page {
+  position: relative;
+  width: 210mm;
+  height: 297mm;
+  background: var(--paper);
+  overflow: hidden;
+  page-break-after: always;
+  break-after: page;
+  box-shadow: 0 6px 24px rgba(30, 36, 56, 0.14);
+}
+
+.page:last-child {
+  page-break-after: auto;
+  break-after: auto;
+}
+
+/* RTL facing spread: Right (even) page has spine on LEFT; Left (odd) page has spine on RIGHT */
+.page--right {
+  padding: 11mm 11mm 10mm 18mm;
+}
+
+.page--left {
+  padding: 11mm 18mm 10mm 11mm;
+}
+
+.page--cover {
+  padding: 12mm;
+}
+
+.page-frame {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 4mm;
+}
+
+/* Draft stamp shown only when --draft mode is active */
+.draft-stamp {
+  position: absolute;
+  top: 3mm;
+  left: 12mm;
+  right: 12mm;
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--font-latin);
+  font-size: 7.5pt;
+  color: #64748b;
+  direction: ltr;
+  pointer-events: none;
+}
+
+/* Shared page footer */
+.page-footer {
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 2mm;
+  border-top: 1px solid var(--border-soft);
+  font-size: 10pt;
+  color: var(--ink-muted);
+}
+
+.page-footer-num {
+  font-family: var(--font-latin);
+  font-weight: 700;
+  font-size: 9.5pt;
+  color: var(--theme-dark);
+}
+
+/* ======================== COVER PAGE ======================== */
+.cover-frame {
+  width: 100%;
+  height: 100%;
+  border: 3px solid #f59e0b;
+  border-radius: 10mm;
+  background: linear-gradient(180deg, #fffdf6 0%, #fff7e6 100%);
+  padding: 12mm 10mm;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  text-align: center;
+}
+
+.cover-bismillah {
+  font-size: 24pt;
+  line-height: 1.8;
+  color: #9a3412;
+}
+
+.cover-title-ur {
+  font-size: 30pt;
+  line-height: 1.6;
+  color: #1e2438;
+}
+
+.cover-title-en {
+  font-size: 17pt;
+  font-weight: 800;
+  color: #b45309;
+  margin-top: 2mm;
+}
+
+.cover-pills {
+  display: flex;
+  gap: 4mm;
+  justify-content: center;
+  margin-top: 4mm;
+}
+
+.cover-pill {
+  padding: 1.5mm 5mm;
+  border-radius: 999px;
+  font-size: 11.5pt;
+  background: #ffffff;
+  border: 1.5px solid #f59e0b;
+  color: #9a3412;
+}
+
+.cover-art-placeholder {
+  width: 100%;
+  height: 112mm;
+  border-radius: 8mm;
+  border: 2.5px dashed #f59e0b;
+  background: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3mm;
+  padding: 8mm;
+}
+
+.cover-name-box {
+  width: 85%;
+  padding: 4mm 6mm;
+  border-radius: 5mm;
+  background: #ffffff;
+  border: 2px solid #fed7aa;
+}
+
+.cover-name-label {
+  font-size: 13pt;
+  color: #9a3412;
+}
+
+.cover-name-line {
+  height: 10mm;
+  border-bottom: 2px dashed #cbd5e1;
+}
+
+.cover-source {
+  font-size: 11pt;
+  color: var(--ink-muted);
+}
+
+/* ======================== TOC & GUIDE ======================== */
+.matter-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 4mm 6mm;
+  border-radius: 5mm;
+  background: var(--theme-soft);
+  border: 2px solid var(--theme-mid);
+}
+
+.matter-title-ur {
+  font-size: 22pt;
+  line-height: 1.55;
+  color: var(--theme-dark);
+}
+
+.matter-title-en {
+  font-size: 11pt;
+  font-weight: 700;
+  color: var(--ink-muted);
+}
+
+.toc-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 3.5mm;
+  margin-top: 2mm;
+}
+
+.toc-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4mm;
+  padding: 3.5mm 5mm;
+  border-radius: 4.5mm;
+  border: 1.5px solid var(--border-soft);
+  background: var(--cream);
+}
+
+.toc-row-right {
+  display: flex;
+  align-items: center;
+  gap: 4mm;
+}
+
+.toc-num {
+  width: 9mm;
+  height: 9mm;
+  border-radius: 50%;
+  background: var(--theme-main);
+  color: #ffffff;
+  font-family: var(--font-latin);
+  font-weight: 800;
+  font-size: 12pt;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.toc-ur {
+  font-size: 14pt;
+  color: var(--ink-dark);
+}
+
+.toc-en {
+  font-size: 9.5pt;
+  color: var(--ink-muted);
+  display: block;
+}
+
+.toc-page-pill {
+  font-family: var(--font-latin);
+  font-size: 9.5pt;
+  font-weight: 700;
+  color: var(--theme-dark);
+  background: var(--theme-soft);
+  border: 1px solid var(--theme-mid);
+  border-radius: 999px;
+  padding: 1mm 3.5mm;
+  white-space: nowrap;
+}
+
+.guide-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 4.5mm;
+  margin-top: 2mm;
+}
+
+.guide-card {
+  padding: 4.5mm 5.5mm;
+  border-radius: 5mm;
+  background: var(--cream);
+  border: 1.5px solid var(--border-soft);
+}
+
+.guide-card-ur {
+  font-size: 14.5pt;
+  color: var(--ink-dark);
+}
+
+.guide-card-en {
+  font-size: 10pt;
+  color: var(--ink-muted);
+  margin-top: 1.5mm;
+}
+
+/* ======================== LEARN PAGE (LOCKED 1-LAYOUT) ======================== */
+.learn-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4mm;
+  padding: 3mm 5mm;
+  border-radius: 5mm;
+  background: var(--theme-soft);
+  border: 2px solid var(--theme-mid);
+}
+
+.learn-header-right {
+  display: flex;
+  align-items: center;
+  gap: 3.5mm;
+}
+
+.dua-badge {
+  width: 10.5mm;
+  height: 10.5mm;
+  border-radius: 50%;
+  background: var(--theme-main);
+  color: #ffffff;
+  font-family: var(--font-latin);
+  font-size: 14pt;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.learn-title-ur {
+  font-size: 19pt;
+  line-height: 1.55;
+  color: var(--theme-dark);
+}
+
+.learn-title-en {
+  font-size: 10pt;
+  font-weight: 700;
+  color: var(--ink-muted);
+  white-space: nowrap;
+}
+
+/* 70% Kid-First Story Zone */
+.story-zone {
+  flex: 1 1 auto;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 3.5mm;
+}
+
+.story-canvas {
+  flex: 1 1 auto;
+  min-height: 120mm;
+  border-radius: 6mm;
+  border: 2.5px solid var(--theme-mid);
+  background: var(--cream);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.story-canvas img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.scene-svg-art {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.scene-three-host {
+  width: 100%;
+  height: 100%;
+  min-height: 118mm;
+  display: block;
+}
+
+.scene-three-host canvas {
+  width: 100% !important;
+  height: 100% !important;
+  display: block;
+}
+
+/* Screen-only Dua 1 SVG vs Three.js comparison controls */
+.art-compare-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-latin);
+  font-size: 9pt;
+  color: var(--ink-muted);
+}
+
+.art-compare-bar button {
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1.5px solid var(--theme-mid);
+  background: #ffffff;
+  color: var(--ink-dark);
+  font-size: 8.5pt;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.art-compare-bar button.is-active {
+  background: var(--theme-main);
+  border-color: var(--theme-main);
+  color: #ffffff;
+}
+
+.art-compare-split {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3mm;
+  padding: 2.5mm;
+  background: #fffdf8;
+}
+
+.art-compare-pane {
+  position: relative;
+  border: 1.5px solid var(--theme-mid);
+  border-radius: 4mm;
+  overflow: hidden;
+  background: #fffaf0;
+  display: flex;
+  flex-direction: column;
+}
+
+.art-compare-badge {
+  position: absolute;
+  top: 6px;
+  left: 6px;
+  z-index: 2;
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: rgba(154, 52, 18, 0.9);
+  color: #ffffff;
+  font-family: var(--font-latin);
+  font-size: 8pt;
+  font-weight: 700;
+}
+
+.art-compare-badge--three {
+  background: rgba(30, 64, 175, 0.9);
+}
+
+/* Clean wireframe placeholder so designers audit layout before art is finished */
+.art-placeholder {
+  width: 100%;
+  height: 100%;
+  padding: 8mm;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 3mm;
+  background: repeating-linear-gradient(
+    -45deg,
+    var(--cream),
+    var(--cream) 8px,
+    var(--theme-soft) 8px,
+    var(--theme-soft) 16px
+  );
+}
+
+.art-placeholder-tag {
+  font-family: var(--font-latin);
+  font-size: 10.5pt;
+  font-weight: 800;
+  padding: 1.5mm 4.5mm;
+  border-radius: 999px;
+  background: var(--theme-main);
+  color: #ffffff;
+}
+
+.art-placeholder-outfit {
+  font-family: var(--font-latin);
+  font-size: 10.5pt;
+  font-weight: 700;
+  color: var(--ink-dark);
+  max-width: 145mm;
+}
+
+.art-placeholder-brief {
+  font-family: var(--font-latin);
+  font-size: 9pt;
+  color: var(--ink-muted);
+  max-width: 145mm;
+  line-height: 1.45;
+}
+
+/* Compact 3-Step RTL Visual Cue Strip */
+.steps-strip {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 3mm;
+  direction: rtl;
+}
+
+.step-pill {
+  display: flex;
+  align-items: center;
+  gap: 2.5mm;
+  padding: 2.2mm 3.5mm;
+  border-radius: 4mm;
+  background: var(--theme-soft);
+  border: 1.5px solid var(--theme-mid);
+}
+
+.step-num {
+  width: 6.5mm;
+  height: 6.5mm;
+  border-radius: 50%;
+  background: var(--theme-main);
+  color: #ffffff;
+  font-family: var(--font-latin);
+  font-weight: 800;
+  font-size: 10pt;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.step-ur {
+  font-size: 12pt;
+  line-height: 1.65;
+  color: var(--ink-dark);
+}
+
+.step-en {
+  font-size: 8.5pt;
+  color: var(--ink-muted);
+  display: block;
+}
+
+/* Quiet Parent/Teacher Strip (~28% height) */
+.parent-strip {
+  padding: 4mm 6mm;
+  border-radius: 6mm;
+  background: #f8fafc;
+  border: 2px solid var(--theme-main);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 1.8mm;
+}
+
+.context-note {
+  display: flex;
+  align-items: center;
+  gap: 3mm;
+  padding: 0.8mm 4mm;
+  border-radius: 999px;
+  background: var(--theme-soft);
+  border: 1px solid var(--theme-mid);
+  font-size: 10.5pt;
+  color: var(--theme-dark);
+}
+
+.arabic-dua {
+  color: var(--ink-dark);
+  line-height: 1.75;
+  padding: 0.5mm 0;
+}
+
+.arabic-dua--short { font-size: 32pt; }
+.arabic-dua--medium { font-size: 25pt; }
+.arabic-dua--long { font-size: 20pt; }
+
+.urdu-translation {
+  font-size: 14pt;
+  line-height: 1.85;
+  color: var(--ink-dark);
+}
+
+.en-sub-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2mm 5mm;
+  font-size: 9.5pt;
+  color: var(--ink-muted);
+}
+
+.roman-pron {
+  font-weight: 700;
+  color: var(--theme-dark);
+}
+
+.ref-row {
+  width: 100%;
+  margin-top: 1mm;
+  padding-top: 1.5mm;
+  border-top: 1px dashed #cbd5e1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 9.5pt;
+  color: var(--ink-muted);
+}
+
+/* ======================== PLAY PAGE (PRESCHOOL-SAFE) ======================== */
+.play-prompt-card {
+  padding: 3.5mm 5.5mm;
+  border-radius: 5mm;
+  background: var(--theme-soft);
+  border: 2px solid var(--theme-mid);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4mm;
+}
+
+.play-prompt-ur {
+  font-size: 16pt;
+  line-height: 1.7;
+  color: var(--theme-dark);
+}
+
+.play-prompt-en {
+  font-size: 9.5pt;
+  font-weight: 700;
+  color: var(--ink-muted);
+}
+
+.coloring-card {
+  flex: 1 1 auto;
+  min-height: 0;
+  border-radius: 7mm;
+  border: 2.5px dashed var(--theme-main);
+  background: #ffffff;
+  padding: 6mm;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.coloring-svg {
+  width: 100%;
+  height: 100%;
+  max-height: 155mm;
+}
+
+/* Simple 3-Star RTL Practice Strip (Ages 3-5) */
+.practice-card {
+  padding: 4.5mm 6mm;
+  border-radius: 6mm;
+  background: var(--cream);
+  border: 2px solid var(--theme-mid);
+  display: flex;
+  flex-direction: column;
+  gap: 3mm;
+}
+
+.practice-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.practice-ur {
+  font-size: 14.5pt;
+  color: var(--theme-dark);
+}
+
+.practice-en {
+  font-size: 9.5pt;
+  font-weight: 700;
+  color: var(--ink-muted);
+}
+
+.stars-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  direction: rtl;
+  padding: 1mm 0;
+}
+
+.star-slot {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5mm;
+}
+
+.star-svg {
+  width: 24mm;
+  height: 24mm;
+}
+
+.star-label-ur {
+  font-size: 11pt;
+  color: var(--ink-muted);
+}
+
+/* ======================== CERTIFICATE & REFERENCES ======================== */
+.cert-frame {
+  width: 100%;
+  height: 100%;
+  border: 3px solid #f59e0b;
+  border-radius: 9mm;
+  background: linear-gradient(180deg, #fffdf7 0%, #fffbeb 100%);
+  padding: 12mm 10mm;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  text-align: center;
+}
+
+.cert-arabic {
+  font-size: 24pt;
+  color: #92400e;
+}
+
+.cert-title-ur {
+  font-size: 28pt;
+  color: #1e2438;
+}
+
+.cert-title-en {
+  font-size: 15pt;
+  font-weight: 800;
+  color: #b45309;
+}
+
+.cert-name-line {
+  width: 120mm;
+  height: 12mm;
+  border-bottom: 2.5px dashed #94a3b8;
+  margin: 4mm auto;
+}
+
+.cert-sigs {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14mm;
+  margin-top: 4mm;
+}
+
+.cert-sig-line {
+  height: 10mm;
+  border-bottom: 2px solid #94a3b8;
+  margin-bottom: 2mm;
+}
+
+.ref-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 3mm;
+  direction: rtl;
+}
+
+.ref-table th,
+.ref-table td {
+  padding: 3.5mm 4mm;
+  border: 1.5px solid var(--border-soft);
+  text-align: right;
+  vertical-align: middle;
+}
+
+.ref-table th {
+  background: var(--theme-soft);
+  color: var(--theme-dark);
+  font-size: 12.5pt;
+}
+
+.ref-table td {
+  font-size: 11.5pt;
+}
+
+/* Print overrides */
+@media print {
+  html,
+  body {
+    background: #ffffff;
+  }
+
+  .book {
+    gap: 0;
+    padding: 0;
+  }
+
+  .page {
+    box-shadow: none;
+  }
+
+  .art-compare-bar {
+    display: none;
+  }
+}

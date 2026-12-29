@@ -1,0 +1,30 @@
+{
+  "name": "dua-v3",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "verify": "tsx scripts/verify-data.ts",
+    "pdf": "npm run verify && npm run build && tsx scripts/build-pdf.ts",
+    "pdf:draft": "npm run verify && npm run build && tsx scripts/build-pdf.ts --draft"
+  },
+  "dependencies": {
+    "@types/three": "^0.188.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "three": "^0.188.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "@types/react": "^19.0.10",
+    "@types/react-dom": "^19.0.4",
+    "@vitejs/plugin-react": "^4.3.4",
+    "playwright-core": "^1.51.1",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2",
+    "vite": "^6.2.1"
+  }
+}

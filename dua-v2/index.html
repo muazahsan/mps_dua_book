@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Little Book of Duas — جماعتِ ابتدائیہ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@500;700;800&family=Fredoka:wght@400;500;600;700&family=Gulzar&family=Lateef:wght@400;700&family=Mirza:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600;700&family=Noto+Nastaliq+Urdu:wght@400;700&family=Nunito:wght@400;500;600;700;800&family=Scheherazade+New:wght@400;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css?v=83" />
+</head>
+<body>
+  <!-- Floating Screen-Only Print Toolbar (hidden when printing) -->
+  <div class="print-toolbar">
+    <div class="print-toolbar-title">
+      <span>📖 My Little Book of Duas — جماعتِ ابتدائیہ</span>
+      <span class="print-toolbar-meta"><span data-page-of="total">19</span> A4 Pages</span>
+    </div>
+    <div class="toolbar-controls">
+      <label class="font-picker" for="arabic-font-select">
+        <span>Arabic Font:</span>
+        <select id="arabic-font-select" aria-label="Choose Arabic font">
+          <option value="qpc-hafs">1. QPC Hafs (Uthmanic Mushaf)</option>
+          <option value="kfgqpc-nastaleeq">2. KFGQPC Nastaleeq (IndoPak)</option>
+          <option value="digital-khatt-indopak">3. Digital Khatt IndoPak</option>
+          <option value="amiri">4. Amiri (Classic Quranic)</option>
+          <option value="scheherazade">5. Scheherazade New (Traditional)</option>
+          <option value="noto-naskh">6. Noto Naskh Arabic (Clear)</option>
+          <option value="lateef">7. Lateef (Soft Rounded)</option>
+          <option value="cairo">8. Cairo (Modern Kids)</option>
+          <option value="al-qalam-1">9. Al Qalam Quran Majeed 1 (Indo-Pak Qaida)</option>
+          <option value="al-qalam-2">10. Al Qalam Quran Majeed 2 (Clean Indo-Pak)</option>
+        </select>
+      </label>
+      <label class="font-picker" for="urdu-font-select">
+        <span>Urdu Font:</span>
+        <select id="urdu-font-select" aria-label="Choose Urdu font">
+          <option value="gulzar">1. Gulzar (Modern Nastaleeq)</option>
+          <option value="alvi-nastaleeq">2. Alvi Nastaleeq Regular</option>
+          <option value="jameel-noori">3. Jameel Noori Nastaleeq Regular</option>
+          <option value="faiz-lahori">4. Faiz Lahori Nastaleeq</option>
+          <option value="khat-e-naqsh">5. Urdu Khat-e-Naqsh Nastalique</option>
+          <option value="mehr-nastaleeq">6. Mehr Nastaleeq (Crisp Fast)</option>
+          <option value="noto-nastaliq">7. Noto Nastaliq Urdu (Classic)</option>
+          <option value="noto-naskh">8. Noto Naskh (Easy Kids Naskh)</option>
+          <option value="lateef">9. Lateef (Soft Naskh)</option>
+          <option value="mirza">10. Mirza (Storybook Naskh)</option>
+        </select>
+      </label>
+      <label class="font-picker" for="text-mode-select">
+        <span>Text Mode:</span>
+        <select id="text-mode-select" aria-label="Choose text display and Photoshop export mode">
+          <option value="full">1. With Text (Normal)</option>
+          <option value="blank-pills">2. No Text · Keep Boxes &amp; Pills (Option A)</option>
+          <option value="clean-scenes">3. No Text · Clean Scene Art (Option B)</option>
+        </select>
+      </label>
+      <button class="print-btn print-btn--alt" type="button" id="print-no-text-btn">🖨️ Print Without Text</button>
+      <button class="print-btn" type="button" onclick="window.print()">🖨️ Print / Save PDF</button>
+    </div>
+  </div>
+
+  <main class="book">
+    <!-- ====================================================================
+         PAGE 1: FRONT COVER
+         ==================================================================== -->
+    <section class="page page-cover" data-page="1" data-page-role="cover">
+      <div class="cover-frame">
+        <div class="cover-bismillah" dir="rtl" lang="ar">بِسْمِ اللّٰهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
+
+        <div class="cover-title-block">
+          <div class="cover-urdu-title cover-urdu-title--main" dir="rtl" lang="ur">جماعتِ ابتدائیہ — پیاری دُعائیں</div>
+          <h1 class="cover-h1">My Little Book of <span class="cover-title-accent">Duas</span></h1>
+          <div class="cover-pills">
+            <span class="cover-pill pill-orange"><span data-dua-count>7</span> پیاری دُعائیں · <span data-dua-count>7</span> Duas</span>
+            <span class="cover-pill pill-green">عربی · اُردو · English</span>
+          </div>
+        </div>
+
+        <div class="cover-art-box">
+          <img src="assets/illustrations/cover.jpg?v=2" alt="Two smiling Muslim children reading a glowing storybook of duas surrounded by stars" />
+        </div>
+
+        <div class="cover-name-box">
+          <div class="cover-name-label">🌟 This book belongs to:</div>
+          <div class="cover-name-line"></div>
+        </div>
+
+        <div class="cover-source-note">
+          <span>Based on</span>
+          <span class="urdu-text cover-source-ur" dir="rtl" lang="ur">بہتر محمدی دُعائیں، پہلا حصہ (جماعتِ ابتدائیہ)</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         PAGE 2: HOW TO USE THIS BOOK (URDU-FIRST, KID-FRIENDLY ADVENTURE + TOC)
+         ==================================================================== -->
+    <section class="page page-guide theme-neutral" data-page="2" data-page-role="guide">
+      <div class="page-frame">
+        <div class="guide-body">
+          <div class="index-stage">
+            <img class="index-stage-bg" src="assets/illustrations/index-bg.jpg?v=1" alt="Soft watercolor index page background with a little Muslim boy reading an open book in the bottom-left corner" />
+
+            <div class="index-overlay">
+              <!-- Simple Urdu-First Index Header -->
+              <header class="index-header" dir="rtl">
+                <h2 class="urdu-text index-title-ur" dir="rtl" lang="ur">فہرستِ اسباق</h2>
+                <p class="urdu-text index-guide-ur" dir="rtl" lang="ur">یہ پیاری کتاب کیسے پڑھیں؟ — تصویر دیکھیں، سنیں اور پیار سے دُہرائیں!</p>
+                <div class="index-sub-en" dir="ltr">Table of Contents · <span data-dua-count>7</span> Daily Duas</div>
+              </header>
+
+              <!-- Simple 7-Lesson List (populated dynamically by render.js from duas.js) -->
+              <div id="toc-list" class="toc-list" dir="rtl"></div>
+
+              <!-- Compact Bonus Pages Grid (positioned clear of the bottom-left boy) -->
+              <div class="toc-bonus-row index-bonus-grid" dir="rtl">
+                <div class="toc-bonus-pill">
+                  <span class="urdu-text toc-bonus-ur" dir="rtl" lang="ur">تصویری کھیل</span>
+                  <span class="toc-bonus-en" dir="ltr">Picture Quiz · <span data-page-of="quiz" data-prefix="p. ">p. 17</span></span>
+                </div>
+                <div class="toc-bonus-pill">
+                  <span class="urdu-text toc-bonus-ur" dir="rtl" lang="ur">ستاروں کا چارٹ</span>
+                  <span class="toc-bonus-en" dir="ltr">Star Chart · <span data-page-of="tracker" data-prefix="p. ">p. 18</span></span>
+                </div>
+                <div class="toc-bonus-pill">
+                  <span class="urdu-text toc-bonus-ur" dir="rtl" lang="ur">شاباش انعام</span>
+                  <span class="toc-bonus-en" dir="ltr">Certificate · <span data-page-of="certificate" data-prefix="p. ">p. 19</span></span>
+                </div>
+                <div class="toc-bonus-pill">
+                  <span class="urdu-text toc-bonus-ur" dir="rtl" lang="ur">والدین کے لیے</span>
+                  <span class="toc-bonus-en" dir="ltr">References · <span data-page-of="references" data-prefix="p. ">p. 20</span></span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <footer class="page-footer" dir="rtl">
+          <span class="page-footer-num" dir="ltr">Page 2</span>
+        </footer>
+      </div>
+    </section>
+
+    <!-- Dua Learn + Play pages are inserted here by render.js from duas.js -->
+    <div id="dua-pages-anchor"></div>
+
+    <!-- ====================================================================
+         BIG PICTURE MATCHING QUIZ (rendered by render.js from duas.js)
+         ==================================================================== -->
+    <div id="quiz-page-anchor"></div>
+
+    <!-- ====================================================================
+         7-DAY DUA STAR TRACKER
+         ==================================================================== -->
+    <section class="page theme-3" data-page="18" data-page-role="tracker">
+      <div class="page-frame">
+        <div>
+          <div class="guide-banner banner-tracker">
+            <div>
+              <h2>⭐ My 7-Day Dua Star Chart</h2>
+              <div class="fs-9-5">Color a star or place a sticker every time you practice!</div>
+            </div>
+            <div class="urdu-text banner-ur" dir="rtl" lang="ur">میرا ہفتہ وار چارٹ</div>
+          </div>
+
+          <table class="tracker-table" aria-label="7-Day Dua Practice Star Chart">
+            <thead>
+              <tr>
+                <th>My Daily Dua</th>
+                <th>Mon</th>
+                <th>Tue</th>
+                <th>Wed</th>
+                <th>Thu</th>
+                <th>Fri</th>
+                <th>Sat</th>
+                <th>Sun</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>1. Eating &amp; Drinking</strong><br /><span class="tracker-sub">Bismillah</span></td>
+                <td>☆</td><td>☆</td><td>☆</td><td>☆</td><td>☆</td><td>☆</td><td>☆</td>
+              </tr>
+              <tr>
+                <td><strong>2. When Sneezing</strong><br /><span class="tracker-sub">Alhamdulillah</span></td>
+                <td>☆</td><td>☆</td><td>☆</td><td>☆</td><td>☆</td><td>☆</td><td>☆</td>
+              </tr>
+              <tr>
+                <td><strong>3. Meeting Others</strong><br /><span class="tracker-sub">Assalamu Alaikum</span></td>
+                <td>☆</td><td>☆</td><td>☆</td><td>☆</td><td>☆</td><td>☆</td><td>☆</td>
+              </tr>
+              <tr>
+                <td><strong>4. Seeking Knowledge</strong><br /><span class="tracker-sub">Rabbi Zidni Ilma</span></td>
+                <td>☆</td><td>☆</td><td>☆</td><td>☆</td><td>☆</td><td>☆</td><td>☆</td>
+              </tr>
+              <tr>
+                <td><strong>5. Kalima Tayyibah</strong><br /><span class="tracker-sub">Our Special Belief</span></td>
+                <td>☆</td><td>☆</td><td>☆</td><td>☆</td><td>☆</td><td>☆</td><td>☆</td>
+              </tr>
+              <tr>
+                <td><strong>6. Before Sleeping</strong><br /><span class="tracker-sub">Allahumma Bismika...</span></td>
+                <td>☆</td><td>☆</td><td>☆</td><td>☆</td><td>☆</td><td>☆</td><td>☆</td>
+              </tr>
+              <tr>
+                <td><strong>7. Leaving Home</strong><br /><span class="tracker-sub">Bismillah</span></td>
+                <td>☆</td><td>☆</td><td>☆</td><td>☆</td><td>☆</td><td>☆</td><td>☆</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <div class="star-box mt-14">
+            <div class="star-box-text">
+              <strong>🏆 Weekly Goal: Color 25+ Stars to Unlock Your Certificate!</strong>
+              <span>Count your colored stars at the end of the week: ______ / 49 Stars</span>
+            </div>
+          </div>
+        </div>
+
+        <footer class="page-footer">
+          <span class="page-footer-num" data-page-of="tracker" data-prefix="Page ">Page 18</span>
+        </footer>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         CERTIFICATE OF ACHIEVEMENT
+         ==================================================================== -->
+    <section class="page theme-5" data-page="19" data-page-role="certificate">
+      <div class="cert-frame">
+        <div class="cert-ribbon"><span>🌟 CERTIFICATE OF ACHIEVEMENT 🌟</span></div>
+
+        <div>
+          <div class="cert-mashaallah" dir="rtl" lang="ar">مَا شَاءَ اللّٰهُ تَبَارَكَ اللّٰهُ</div>
+          <h2 class="cert-title">Super Dua Champion!</h2>
+          <div class="urdu-text cert-urdu" dir="rtl" lang="ur">جماعتِ ابتدائیہ — پیاری دُعاؤں کا انعام</div>
+        </div>
+
+        <svg width="110" height="110" viewBox="0 0 110 110" aria-label="Golden Trophy Badge">
+          <circle cx="55" cy="55" r="50" fill="#fffbeb" stroke="#f5a623" stroke-width="4" />
+          <polygon points="55,16 66,40 92,43 72,60 78,86 55,73 32,86 38,60 18,43 44,40" fill="#ffd43b" stroke="#d97706" stroke-width="3" />
+        </svg>
+
+        <div>
+          <div class="cert-presented">This award is proudly presented to:</div>
+          <div class="cert-name-line"></div>
+          <p class="english-text cert-text">
+            For wonderfully learning and practicing all <strong><span data-dua-count>7</span> Daily Duas &amp; Kalima Tayyibah</strong>
+            from <em>My Little Book of Duas (جماعتِ ابتدائیہ)</em>!
+          </p>
+        </div>
+
+        <div class="cert-sigs">
+          <div class="cert-sig-box">
+            <div class="cert-sig-line"></div>
+            <strong class="cert-sig-label">Teacher / Parent Signature</strong>
+          </div>
+          <div class="cert-sig-box">
+            <div class="cert-sig-line"></div>
+            <strong class="cert-sig-label">Date</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final "For Parents: References" page is inserted here by render.js -->
+    <div id="references-page-anchor"></div>
+  </main>
+
+  <!-- Data & template renderer (normal scripts, no module, works on file://) -->
+  <script src="duas.js?v=47"></script>
+  <script src="render.js?v=29"></script>
+
+  <!-- Screen-only live Arabic & Urdu font switcher -->
+  <script>
+    (function () {
+      const ARABIC_FONTS = {
+        'qpc-hafs': "'QPC Hafs', 'Amiri', serif",
+        'kfgqpc-nastaleeq': "'KFGQPC Nastaleeq', 'Amiri', serif",
+        'digital-khatt-indopak': "'Digital Khatt IndoPak', 'Amiri', serif",
+        'amiri': "'Amiri', 'Noto Naskh Arabic', serif",
+        'scheherazade': "'Scheherazade New', 'Amiri', serif",
+        'noto-naskh': "'Noto Naskh Arabic', 'Amiri', serif",
+        'lateef': "'Lateef', 'Amiri', serif",
+        'cairo': "'Cairo', 'Noto Naskh Arabic', sans-serif",
+        'al-qalam-1': "'Al Qalam Quran Majeed 1', 'Amiri', serif",
+        'al-qalam-2': "'Al Qalam Quran Majeed 2', 'Amiri', serif"
+      };
+
+      const URDU_FONTS = {
+        'gulzar': "'Gulzar', 'Noto Nastaliq Urdu', serif",
+        'alvi-nastaleeq': "'Alvi Nastaleeq Regular', 'Noto Nastaliq Urdu', serif",
+        'jameel-noori': "'Jameel Noori Nastaleeq Regular', 'Noto Nastaliq Urdu', serif",
+        'faiz-lahori': "'Faiz Lahori Nastaleeq', 'Noto Nastaliq Urdu', serif",
+        'khat-e-naqsh': "'Urdu Khat-e-Naqsh Nastalique', 'Mehr Nastaleeq', 'Noto Nastaliq Urdu', serif",
+        'mehr-nastaleeq': "'Mehr Nastaleeq', 'Noto Nastaliq Urdu', serif",
+        'noto-nastaliq': "'Noto Nastaliq Urdu', 'Jameel Noori Nastaleeq Regular', serif",
+        'noto-naskh': "'Noto Naskh Arabic', 'Noto Nastaliq Urdu', serif",
+        'lateef': "'Lateef', 'Noto Nastaliq Urdu', serif",
+        'mirza': "'Mirza', 'Noto Nastaliq Urdu', serif"
+      };
+
+      const arabicSelect = document.getElementById('arabic-font-select');
+      const urduSelect = document.getElementById('urdu-font-select');
+
+      function applyFonts(arabicKey, urduKey) {
+        if (ARABIC_FONTS[arabicKey]) {
+          document.documentElement.style.setProperty('--font-arabic', ARABIC_FONTS[arabicKey]);
+          document.documentElement.dataset.arabicFont = arabicKey;
+          arabicSelect.value = arabicKey;
+        }
+        if (URDU_FONTS[urduKey]) {
+          document.documentElement.style.setProperty('--font-urdu', URDU_FONTS[urduKey]);
+          document.documentElement.dataset.urduFont = urduKey;
+          urduSelect.value = urduKey;
+        }
+      }
+
+      let savedArabic = 'amiri';
+      let savedUrdu = 'noto-nastaliq';
+      try {
+        savedArabic = localStorage.getItem('duaBookArabicFont') || 'amiri';
+        savedUrdu = localStorage.getItem('duaBookUrduFont') || 'noto-nastaliq';
+      } catch (e) {}
+
+      applyFonts(savedArabic, savedUrdu);
+
+      arabicSelect.addEventListener('change', function () {
+        applyFonts(arabicSelect.value, urduSelect.value);
+        try { localStorage.setItem('duaBookArabicFont', arabicSelect.value); } catch (e) {}
+      });
+
+      urduSelect.addEventListener('change', function () {
+        applyFonts(arabicSelect.value, urduSelect.value);
+        try { localStorage.setItem('duaBookUrduFont', urduSelect.value); } catch (e) {}
+      });
+    })();
+  </script>
+
+  <!-- Screen + Print No-Text Mode Switcher (Option A: blank-pills, Option B: clean-scenes) -->
+  <script>
+    (function () {
+      var MODE_KEY = 'duaBookTextMode';
+      var LAST_NO_TEXT_KEY = 'duaBookLastNoTextMode';
+      var VALID = { 'full': true, 'blank-pills': true, 'clean-scenes': true };
+      var select = document.getElementById('text-mode-select');
+      var printNoTextBtn = document.getElementById('print-no-text-btn');
+      var restoreToFullAfterPrint = false;
+
+      function getSaved(key, fallback) {
+        try {
+          var v = localStorage.getItem(key);
+          return v && VALID[v] ? v : fallback;
+        } catch (e) {
+          return fallback;
+        }
+      }
+
+      function applyMode(mode, persist) {
+        if (!VALID[mode]) mode = 'full';
+        document.documentElement.setAttribute('data-text-mode', mode);
+        select.value = mode;
+        if (persist !== false) {
+          try {
+            localStorage.setItem(MODE_KEY, mode);
+            if (mode !== 'full') localStorage.setItem(LAST_NO_TEXT_KEY, mode);
+          } catch (e) {}
+        }
+      }
+
+      applyMode(getSaved(MODE_KEY, 'full'), false);
+
+      select.addEventListener('change', function () {
+        restoreToFullAfterPrint = false;
+        applyMode(select.value, true);
+      });
+
+      printNoTextBtn.addEventListener('click', function () {
+        var current = document.documentElement.getAttribute('data-text-mode') || 'full';
+        if (current === 'full') {
+          var targetNoText = getSaved(LAST_NO_TEXT_KEY, 'blank-pills');
+          if (targetNoText === 'full') targetNoText = 'blank-pills';
+          restoreToFullAfterPrint = true;
+          applyMode(targetNoText, false);
+        } else {
+          restoreToFullAfterPrint = false;
+        }
+        window.print();
+      });
+
+      window.addEventListener('afterprint', function () {
+        if (restoreToFullAfterPrint) {
+          restoreToFullAfterPrint = false;
+          applyMode('full', false);
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

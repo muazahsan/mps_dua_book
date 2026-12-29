@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "leaving",
+  "ageTier": "3-5",
+  "category": "daily-habits",
+  "title": {
+    "ur": [{ "type": "ur", "text": "گھر سے باہر نکلتے وقت یہ کہے" }],
+    "en": "Leaving Home"
+  },
+  "arabic": "بِسْمِ اللّٰهِ",
+  "transliteration": "Bis-mil-lah",
+  "translation": {
+    "ur": [{ "type": "ur", "text": "میں اللہ کا نام لے کر نکلتا / نکلتی ہوں۔" }],
+    "en": "In the name of Allah, I step out of my home."
+  },
+  "reference": {
+    "ur": "(نسائی، حدیث 5486)",
+    "en": "(Sunan an-Nasa’i, Hadith 5486)"
+  }
+}

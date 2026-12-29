@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "meeting",
+  "ageTier": "3-5",
+  "category": "manners",
+  "title": {
+    "ur": [{ "type": "ur", "text": "جب دوسروں سے ملے، تو پہلے یہ کہے" }],
+    "en": "Meeting Others"
+  },
+  "arabic": "السَّلَامُ عَلَيْكُمْ",
+  "transliteration": "As-sa-la-mu a-lai-kum",
+  "translation": {
+    "ur": [{ "type": "ur", "text": "تم پر سلامتی ہو۔" }],
+    "en": "Peace be upon you."
+  },
+  "reference": {
+    "ur": "(بخاری، حدیث 3326 / مسلم، حدیث 2841)",
+    "en": "(Sahih al-Bukhari, Hadith 3326 / Sahih Muslim, Hadith 2841)"
+  }
+}

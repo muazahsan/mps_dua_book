@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "sneezing",
+  "ageTier": "3-5",
+  "category": "daily-habits",
+  "title": {
+    "ur": [{ "type": "ur", "text": "جب چھینک آئے تو یہ کہے" }],
+    "en": "When Sneezing"
+  },
+  "arabic": "الْحَمْدُ لِلّٰهِ",
+  "transliteration": "Al-ham-du lil-lah",
+  "translation": {
+    "ur": [{ "type": "ur", "text": "سب تعریف اللہ ہی کے لیے ہے۔" }],
+    "en": "All praise is for Allah."
+  },
+  "reference": {
+    "ur": "(بخاری، حدیث 6224)",
+    "en": "(Sahih al-Bukhari, Hadith 6224)"
+  }
+}

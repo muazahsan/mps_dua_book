@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "knowledge",
+  "ageTier": "3-5",
+  "category": "learning",
+  "title": {
+    "ur": [{ "type": "ur", "text": "علم حاصل کرنے کی دُعا" }],
+    "en": "Seeking Knowledge"
+  },
+  "arabic": "رَبِّ زِدْنِي عِلْمًا",
+  "transliteration": "Rab-bi zid-ni il-ma",
+  "translation": {
+    "ur": [{ "type": "ur", "text": "اے میرے رب! میرے علم کو زیادہ کر دے۔" }],
+    "en": "O my Lord! Increase me in knowledge."
+  },
+  "reference": {
+    "ur": "(سورۃ طٰہٰ 20 : آیت 114)",
+    "en": "(Surah Taha 20:114)"
+  }
+}

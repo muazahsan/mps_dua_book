@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quranic &amp; Kids Book Font Comparison — Dua 5 (A4)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Amiri:wght@400;700&family=Baloo+Bhaijaan+2:wght@500;700&family=Cairo:wght@500;700&family=Gulzar&family=Harmattan:wght@400;700&family=Lateef:wght@400;700&family=Markazi+Text:wght@400;700&family=Mirza:wght@400;700&family=Noto+Naskh+Arabic:wght@400;700&family=Noto+Nastaliq+Urdu:wght@400;700&family=Noto+Sans+Arabic:wght@400;700&family=Scheherazade+New:wght@400;700&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    @page {
+      size: A4 portrait;
+      margin: 0;
+    }
+
+    /* =====================================================================
+       Existing Quranic & Indo-Pak Arabic Web Fonts
+       ===================================================================== */
+    @font-face {
+      font-family: 'QPC Hafs';
+      src: url('https://verses.quran.foundation/fonts/quran/hafs/uthmanic_hafs/UthmanicHafs1Ver18.woff2') format('woff2');
+      font-weight: 400 700;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    @font-face {
+      font-family: 'KFGQPC Nastaleeq';
+      src: url('https://static-cdn.tarteel.ai/qul/fonts/nastaleeq/KFGQPCNastaleeq-Regular.ttf') format('truetype'),
+           url('https://cdn.jsdelivr.net/gh/quran8vs/IndoPak@main/fonts/indopak-nastaleeq-waqf-lazim.woff2') format('woff2');
+      font-weight: 400 700;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    @font-face {
+      font-family: 'Digital Khatt IndoPak';
+      src: url('https://cdn.jsdelivr.net/gh/quran8vs/IndoPak@main/fonts/2.woff2') format('woff2'),
+           url('https://cdn.jsdelivr.net/gh/quran8vs/IndoPak@main/fonts/DigitalKhattIndoPak.otf') format('opentype');
+      font-weight: 400 700;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    /* =====================================================================
+       Authentic Quranic, Mushaf & Indo-Pak Qaida Fonts (Kids Learning)
+       ===================================================================== */
+    @font-face {
+      font-family: 'PDMS Saleem Quran';
+      src: url('https://cdn.jsdelivr.net/gh/fawazahmed0/quran-api@1/fonts/pdms-saleem-quran.woff2') format('woff2');
+      font-weight: 400 700;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    @font-face {
+      font-family: 'Al Qalam Quran Majeed 1';
+      src: url('https://cdn.jsdelivr.net/gh/fawazahmed0/quran-api@1/fonts/al-qalam-quran-majeed-1.woff2') format('woff2');
+      font-weight: 400 700;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    @font-face {
+      font-family: 'Al Qalam Quran Majeed 2';
+      src: url('https://cdn.jsdelivr.net/gh/fawazahmed0/quran-api@1/fonts/al-qalam-quran-majeed-2.woff2') format('woff2');
+      font-weight: 400 700;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    @font-face {
+      font-family: 'Noorehuda';
+      src: url('https://cdn.jsdelivr.net/gh/fawazahmed0/quran-api@1/fonts/noorehuda.woff2') format('woff2');
+      font-weight: 400 700;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    @font-face {
+      font-family: 'Noorehira';
+      src: url('https://cdn.jsdelivr.net/gh/fawazahmed0/quran-api@1/fonts/noorehira.woff2') format('woff2');
+      font-weight: 400 700;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    @font-face {
+      font-family: 'Noorehidayat';
+      src: url('https://cdn.jsdelivr.net/gh/fawazahmed0/quran-api@1/fonts/noorehidayat.woff2') format('woff2');
+      font-weight: 400 700;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    @font-face {
+      font-family: 'Me Quran';
+      src: url('https://cdn.jsdelivr.net/gh/fawazahmed0/quran-api@1/fonts/me-quran.woff2') format('woff2');
+      font-weight: 400 700;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    @font-face {
+      font-family: 'Muhammadi Quranic';
+      src: url('https://cdn.jsdelivr.net/gh/fawazahmed0/quran-api@1/fonts/muhammadi-quranic.woff2') format('woff2');
+      font-weight: 400 700;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    @font-face {
+      font-family: 'KFGQPC Uthman Taha Naskh';
+      src: url('https://cdn.jsdelivr.net/gh/fawazahmed0/quran-api@1/fonts/kfgqpc-uthman-taha-naskh.woff2') format('woff2');
+      font-weight: 400 700;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    @font-face {
+      font-family: 'Al Mushaf';
+      src: url('https://cdn.jsdelivr.net/gh/fawazahmed0/quran-api@1/fonts/al-mushaf.woff2') format('woff2');
+      font-weight: 400 700;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    @font-face {
+      font-family: 'Kitab';
+      src: url('https://cdn.jsdelivr.net/gh/fawazahmed0/quran-api@1/fonts/kitab.woff2') format('woff2');
+      font-weight: 400 700;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    @font-face {
+      font-family: 'Uthmanic Hafs Simple';
+      src: url('https://cdn.jsdelivr.net/gh/fawazahmed0/quran-api@1/fonts/uthmanic-hafs1-ver18.woff2') format('woff2');
+      font-weight: 400 700;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    /* =====================================================================
+       Existing & Kids Textbook Urdu Nastaleeq / Naskh Web Fonts
+       ===================================================================== */
+    @font-face {
+      font-family: 'Alvi Nastaleeq Regular';
+      src: local('Alvi Nastaleeq'),
+           local('Alvi Nastaleeq Regular'),
+           url('https://cdn.jsdelivr.net/gh/tariq-abdullah/urdu-web-font-CDN@main/AlviLahoriNastaleeq.woff2') format('woff2'),
+           url('https://cdn.jsdelivr.net/gh/tariq-abdullah/urdu-web-font-CDN@main/AlviLahori.ttf') format('truetype');
+      font-weight: 400 700;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    @font-face {
+      font-family: 'Jameel Noori Nastaleeq Regular';
+      src: local('Jameel Noori Nastaleeq'),
+           local('Jameel Noori Nastaleeq Regular'),
+           url('https://cdn.jsdelivr.net/gh/tariq-abdullah/urdu-web-font-CDN@main/JameelNooriNastaleeq.woff') format('woff'),
+           url('https://cdn.jsdelivr.net/gh/mrafsarnoori/Urdu-Nastaleeq-Font@main/Jameel-Noori-Nastaleeq-Regular.ttf') format('truetype');
+      font-weight: 400 700;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    @font-face {
+      font-family: 'Faiz Lahori Nastaleeq';
+      src: local('Faiz Lahori Nastaleeq'),
+           url('https://cdn.jsdelivr.net/gh/Gaazi/Faiz-Nastaliq@main/fonts/FaizNastaliq2.woff2') format('woff2');
+      font-weight: 400 700;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    @font-face {
+      font-family: 'Urdu Khat-e-Naqsh Nastalique';
+      src: local('Urdu Khat-e-Naqsh'),
+           local('Urdu Khat-e-Naqsh Nastalique'),
+           url('assets/fonts/Urdu-Khat-e-Naqsh.ttf') format('truetype');
+      font-weight: 400 700;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    @font-face {
+      font-family: 'Mehr Nastaleeq';
+      src: url('https://cdn.jsdelivr.net/gh/tariq-abdullah/urdu-web-font-CDN@main/MehrNastaleeq.ttf') format('truetype');
+      font-weight: 400 700;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    @font-face {
+      font-family: 'PDMS Nastaliq Nafees';
+      src: url('https://cdn.jsdelivr.net/gh/tariq-abdullah/urdu-web-font-CDN@main/PDMS_NastaliqNafees.ttf') format('truetype');
+      font-weight: 400 700;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    @font-face {
+      font-family: 'PDMS Jauhar Regular';
+      src: url('https://cdn.jsdelivr.net/gh/tariq-abdullah/urdu-web-font-CDN@main/_PDMS_Jauhar_Regular.woff') format('woff');
+      font-weight: 400 700;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    @font-face {
+      font-family: 'Nafees Web Naskh';
+      src: url('https://cdn.jsdelivr.net/gh/tariq-abdullah/urdu-web-font-CDN@main/NafeesWeb.ttf') format('truetype');
+      font-weight: 400 700;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    @font-face {
+      font-family: 'Fajer Noori Nastalique';
+      src: url('https://cdn.jsdelivr.net/gh/tariq-abdullah/urdu-web-font-CDN@main/FajerNooriNastalique.ttf') format('truetype');
+      font-weight: 400 700;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    @font-face {
+      font-family: 'Pak Nastaleeq';
+      src: url('https://cdn.jsdelivr.net/gh/tariq-abdullah/urdu-web-font-CDN@main/PakNastaleeq.ttf') format('truetype');
+      font-weight: 400 700;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+      background: #e5e5e5;
+      color: #111111;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    /* Simple screen-only print bar */
+    .toolbar {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 20px;
+      background: #111111;
+      color: #ffffff;
+      font-size: 14px;
+    }
+
+    .toolbar button {
+      padding: 6px 14px;
+      font-size: 13px;
+      font-weight: 600;
+      background: #ffffff;
+      color: #111111;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+
+    .toolbar button:hover {
+      background: #e5e5e5;
+    }
+
+    /* Plain A4 Sheet — No Theme */
+    .sheet {
+      width: 210mm;
+      height: 297mm;
+      margin: 12mm auto;
+      padding: 10mm 14mm;
+      background: #ffffff;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.12);
+      display: flex;
+      flex-direction: column;
+      page-break-after: always;
+      break-after: page;
+      overflow: hidden;
+    }
+
+    .sheet:last-of-type {
+      page-break-after: auto;
+      break-after: auto;
+    }
+
+    .sheet-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      border-bottom: 1.5px solid #111111;
+      padding-bottom: 2.5mm;
+      margin-bottom: 2mm;
+    }
+
+    .sheet-title {
+      font-size: 12.5pt;
+      font-weight: 700;
+      letter-spacing: 0.2px;
+    }
+
+    .sheet-meta {
+      font-size: 9pt;
+      color: #555555;
+    }
+
+    .font-list {
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      justify-content: space-between;
+    }
+
+    .font-row {
+      border-bottom: 1px solid #dddddd;
+      padding: 1.8mm 0;
+      display: flex;
+      flex-direction: column;
+      gap: 1mm;
+    }
+
+    .font-row:last-child {
+      border-bottom: none;
+    }
+
+    .font-label {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 9pt;
+      font-weight: 600;
+      color: #333333;
+    }
+
+    .tag {
+      font-size: 7pt;
+      font-weight: 600;
+      text-transform: uppercase;
+      padding: 1px 5px;
+      border: 1px solid #999999;
+      border-radius: 3px;
+      color: #444444;
+    }
+
+    .sample-ar {
+      direction: rtl;
+      text-align: right;
+      font-size: 22pt;
+      line-height: 1.55;
+      color: #000000;
+    }
+
+    .sample-ur {
+      direction: rtl;
+      text-align: right;
+      font-size: 18.5pt;
+      line-height: 1.9;
+      color: #000000;
+    }
+
+    .sample-ur.tall {
+      font-size: 16.5pt;
+      line-height: 2.15;
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+      }
+      .toolbar {
+        display: none;
+      }
+      .sheet {
+        margin: 0;
+        box-shadow: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <span>Quranic &amp; Kids Book Font Sheet — Dua 5 (6 A4 Pages: 23 Quranic/Kids Arabic + 23 Urdu Kids Book Fonts)</span>
+    <button type="button" onclick="window.print()">Print / Save PDF</button>
+  </div>
+
+  <!-- PAGE 1: ARABIC FONTS (EXISTING 1–8) -->
+  <section class="sheet">
+    <header class="sheet-header">
+      <div class="sheet-title">Arabic Quranic &amp; Kids Fonts — Existing (1–8)</div>
+      <div class="sheet-meta">Page 1 / 6 — Dua 5</div>
+    </header>
+    <div class="font-list">
+      <div class="font-row">
+        <div class="font-label">1. QPC Hafs (Uthmanic Mushaf) <span class="tag">Existing</span></div>
+        <div class="sample-ar" style="font-family: 'QPC Hafs', serif;">لَا اِلٰہَ اِلَّا اللہُ، مُحَمَّدٌ رَّسُوْلُ اللہِ</div>
+      </div>
+      <div class="font-row">
+        <div class="font-label">2. KFGQPC Nastaleeq (IndoPak) <span class="tag">Existing</span></div>
+        <div class="sample-ar" style="font-family: 'KFGQPC Nastaleeq', serif;">لَا اِلٰہَ اِلَّا اللہُ، مُحَمَّدٌ رَّسُوْلُ اللہِ</div>
+      </div>
+      <div class="font-row">
+        <div class="font-label">3. Digital Khatt IndoPak <span class="tag">Existing</span></div>
+        <div class="sample-ar" style="font-family: 'Digital Khatt IndoPak', serif;">لَا اِلٰہَ اِلَّا اللہُ، مُحَمَّدٌ رَّسُوْلُ اللہِ</div>
+      </div>
+      <div class="font-row">
+        <div class="font-label">4. Amiri (Classic Quranic) <span class="tag">Existing</span></div>
+        <div class="sample-ar" style="font-family: 'Amiri', serif;">لَا اِلٰہَ اِلَّا اللہُ، مُحَمَّدٌ رَّسُوْلُ اللہِ</div>
+      </div>
+      <div class="font-row">
+        <div class="font-label">5. Scheherazade New (Traditional) <span class="tag">Existing</span></div>
+        <div class="sample-ar" style="font-family: 'Scheherazade New', serif;">لَا اِلٰہَ اِلَّا اللہُ، مُحَمَّدٌ رَّسُوْلُ اللہِ</div>
+      </div>
+      <div class="font-row">
+        <div class="font-label">6. Noto Naskh Arabic (Clear) <span class="tag">Existing</span></div>
+        <div class="sample-ar" style="font-family: 'Noto Naskh Arabic', serif;">لَا اِلٰہَ اِلَّا اللہُ، مُحَمَّدٌ رَّسُوْلُ اللہِ</div>
+      </div>
+      <div class="font-row">
+        <div class="font-label">7. Lateef (Soft Rounded) <span class="tag">Existing</span></div>
+        <div class="sample-ar" style="font-family: 'Lateef', serif;">لَا اِلٰہَ اِلَّا اللہُ، مُحَمَّدٌ رَّسُوْلُ اللہِ</div>
+      </div>
+      <div class="font-row">
+        <div class="font-label">8. Cairo (Modern Kids) <span class="tag">Existing</span></div>
+        <div class="sample-ar" style="font-family: 'Cairo', sans-serif;">لَا اِلٰہَ اِلَّا اللہُ، مُحَمَّدٌ رَّسُوْلُ اللہِ</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PAGE 2: ARABIC QURANIC & QAIDA FONTS (9–16) -->
+  <section class="sheet">
+    <header class="sheet-header">
+      <div class="sheet-title">Arabic Quranic, Mushaf &amp; Qaida Fonts for Kids (9–16)</div>
+      <div class="sheet-meta">Page 2 / 6 — Dua 5</div>
+    </header>
+    <div class="font-list">
+      <div class="font-row">
+        <div class="font-label">9. PDMS Saleem Quran (Indo-Pak Kids Dua Book) <span class="tag">Quranic</span></div>
+        <div class="sample-ar" style="font-family: 'PDMS Saleem Quran', serif;">لَا اِلٰہَ اِلَّا اللہُ، مُحَمَّدٌ رَّسُوْلُ اللہِ</div>
+      </div>
+      <div class="font-row">
+        <div class="font-label">10. Noorehuda (Classic Noorani Qaida / Mushaf) <span class="tag">Quranic</span></div>
+        <div class="sample-ar" style="font-family: 'Noorehuda', serif;">لَا اِلٰہَ اِلَّا اللہُ، مُحَمَّدٌ رَّسُوْلُ اللہِ</div>
+      </div>
+      <div class="font-row">
+        <div class="font-label">11. Noorehira (Bold Clear Indo-Pak Quran) <span class="tag">Quranic</span></div>
+        <div class="sample-ar" style="font-family: 'Noorehira', serif;">لَا اِلٰہَ اِلَّا اللہُ، مُحَمَّدٌ رَّسُوْلُ اللہِ</div>
+      </div>
+      <div class="font-row">
+        <div class="font-label">12. Noorehidayat (Traditional Indo-Pak Mushaf) <span class="tag">Quranic</span></div>
+        <div class="sample-ar" style="font-family: 'Noorehidayat', serif;">لَا اِلٰہَ اِلَّا اللہُ، مُحَمَّدٌ رَّسُوْلُ اللہِ</div>
+      </div>
+      <div class="font-row">
+        <div class="font-label">13. Al Qalam Quran Majeed 1 (Indo-Pak Qaida) <span class="tag">Quranic</span></div>
+        <div class="sample-ar" style="font-family: 'Al Qalam Quran Majeed 1', serif;">لَا اِلٰہَ اِلَّا اللہُ، مُحَمَّدٌ رَّسُوْلُ اللہِ</div>
+      </div>
+      <div class="font-row">
+        <div class="font-label">14. Al Qalam Quran Majeed 2 (Clean Indo-Pak) <span class="tag">Quranic</span></div>
+        <div class="sample-ar" style="font-family: 'Al Qalam Quran Majeed 2', serif;">لَا اِلٰہَ اِلَّا اللہُ، مُحَمَّدٌ رَّسُوْلُ اللہِ</div>
+      </div>
+      <div class="font-row">
+        <div class="font-label">15. Me Quran (Clear Madani Mushaf) <span class="tag">Quranic</span></div>
+        <div class="sample-ar" style="font-family: 'Me Quran', serif;">لَا اِلٰہَ اِلَّا اللہُ، مُحَمَّدٌ رَّسُوْلُ اللہِ</div>
+      </div>
+      <div class="font-row">
+        <div class="font-label">16. Muhammadi Quranic (Classic Indo-Pak) <span class="tag">Quranic</span></div>
+        <div class="sample-ar" style="font-family: 'Muhammadi Quranic', serif;">لَا اِلٰہَ اِلَّا اللہُ، مُحَمَّدٌ رَّسُوْلُ اللہِ</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PAGE 3: ARABIC QURANIC & QAIDA FONTS (17–23) -->
+  <section class="sheet">
+    <header class="sheet-header">
+      <div class="sheet-title">Arabic Quranic &amp; Kids Learning Fonts (17–23)</div>
+      <div class="sheet-meta">Page 3 / 6 — Dua 5</div>
+    </header>
+    <div class="font-list">
+      <div class="font-row">
+        <div class="font-label">17. Amiri Quran (Classic Quranic Naskh) <span class="tag">Quranic</span></div>
+        <div class="sample-ar" style="font-family: 'Amiri Quran', serif;">لَا اِلٰہَ اِلَّا اللہُ، مُحَمَّدٌ رَّسُوْلُ اللہِ</div>
+      </div>
+      <div class="font-row">
+        <div class="font-label">18. Harmattan (SIL Beginner Reader Naskh) <span class="tag">Kids Book</span></div>
+        <div class="sample-ar" style="font-family: 'Harmattan', serif;">لَا اِلٰہَ اِلَّا اللہُ، مُحَمَّدٌ رَّسُوْلُ اللہِ</div>
+      </div>
+      <div class="font-row">
+        <div class="font-label">19. KFGQPC Uthman Taha Naskh (Official Madinah Mushaf) <span class="tag">Quranic</span></div>
+        <div class="sample-ar" style="font-family: 'KFGQPC Uthman Taha Naskh', serif;">لَا اِلٰہَ اِلَّا اللہُ، مُحَمَّدٌ رَّسُوْلُ اللہِ</div>
+      </div>
+      <div class="font-row">
+        <div class="font-label">20. Al Mushaf (Clear Quranic Script) <span class="tag">Quranic</span></div>
+        <div class="sample-ar" style="font-family: 'Al Mushaf', serif;">لَا اِلٰہَ اِلَّا اللہُ، مُحَمَّدٌ رَّسُوْلُ اللہِ</div>
+      </div>
+      <div class="font-row">
+        <div class="font-label">21. Kitab (Clean Islamic Book Naskh) <span class="tag">Kids Book</span></div>
+        <div class="sample-ar" style="font-family: 'Kitab', serif;">لَا اِلٰہَ اِلَّا اللہُ، مُحَمَّدٌ رَّسُوْلُ اللہِ</div>
+      </div>
+      <div class="font-row">
+        <div class="font-label">22. Uthmanic Hafs Simple (Mushaf) <span class="tag">Quranic</span></div>
+        <div class="sample-ar" style="font-family: 'Uthmanic Hafs Simple', serif;">لَا اِلٰہَ اِلَّا اللہُ، مُحَمَّدٌ رَّسُوْلُ اللہِ</div>
+      </div>
+      <div class="font-row">
+        <div class="font-label">23. Noto Naskh Arabic Bold (High-Contrast Kids) <span class="tag">Kids Book</span></div>
+        <div class="sample-ar" style="font-family: 'Noto Naskh Arabic', serif; font-weight: 700;">لَا اِلٰہَ اِلَّا اللہُ، مُحَمَّدٌ رَّسُوْلُ اللہِ</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PAGE 4: URDU FONTS (EXISTING 1–8) -->
+  <section class="sheet">
+    <header class="sheet-header">
+      <div class="sheet-title">Urdu Kids Book Fonts — Existing (1–8)</div>
+      <div class="sheet-meta">Page 4 / 6 — Dua 5 Translation</div>
+    </header>
+    <div class="font-list">
+      <div class="font-row">
+        <div class="font-label">1. Gulzar (Modern Nastaleeq) <span class="tag">Existing</span></div>
+        <div class="sample-ur tall" style="font-family: 'Gulzar', serif;">ترجمہ: اللہ کے سوا کوئی عبادت کے لائق نہیں، محمد اللہ کے رسول ہیں۔</div>
+      </div>
+      <div class="font-row">
+        <div class="font-label">2. Alvi Nastaleeq Regular <span class="tag">Existing</span></div>
+        <div class="sample-ur" style="font-family: 'Alvi Nastaleeq Regular', serif;">ترجمہ: اللہ کے سوا کوئی عبادت کے لائق نہیں، محمد اللہ کے رسول ہیں۔</div>
+      </div>
+      <div class="font-row">
+        <div class="font-label">3. Jameel Noori Nastaleeq Regular <span class="tag">Existing</span></div>
+        <div class="sample-ur" style="font-family: 'Jameel Noori Nastaleeq Regular', serif;">ترجمہ: اللہ کے سوا کوئی عبادت کے لائق نہیں، محمد اللہ کے رسول ہیں۔</div>
+      </div>
+      <div class="font-row">
+        <div class="font-label">4. Faiz Lahori Nastaleeq <span class="tag">Existing</span></div>
+        <div class="sample-ur" style="font-family: 'Faiz Lahori Nastaleeq', serif;">ترجمہ: اللہ کے سوا کوئی عبادت کے لائق نہیں، محمد اللہ کے رسول ہیں۔</div>
+      </div>
+      <div class="font-row">
+        <div class="font-label">5. Urdu Khat-e-Naqsh Nastalique <span class="tag">Existing</span></div>
+        <div class="sample-ur" style="font-family: 'Urdu Khat-e-Naqsh Nastalique', serif;">ترجمہ: اللہ کے سوا کوئی عبادت کے لائق نہیں، محمد اللہ کے رسول ہیں۔</div>
+      </div>
+      <div class="font-row">
+        <div class="font-label">6. Mehr Nastaleeq (Crisp Fast) <span class="tag">Existing</span></div>
+        <div class="sample-ur" style="font-family: 'Mehr Nastaleeq', serif;">ترجمہ: اللہ کے سوا کوئی عبادت کے لائق نہیں، محمد اللہ کے رسول ہیں۔</div>
+      </div>
+      <div class="font-row">
+        <div class="font-label">7. Noto Nastaliq Urdu (Classic) <span class="tag">Existing</span></div>
+        <div class="sample-ur tall" style="font-family: 'Noto Nastaliq Urdu', serif;">ترجمہ: اللہ کے سوا کوئی عبادت کے لائق نہیں، محمد اللہ کے رسول ہیں۔</div>
+      </div>
+      <div class="font-row">
+        <div class="font-label">8. Noto Naskh Arabic (Easy Kids Naskh) <span class="tag">Existing</span></div>
+        <div class="sample-ur" style="font-family: 'Noto Naskh Arabic', serif;">ترجمہ: اللہ کے سوا کوئی عبادت کے لائق نہیں، محمد اللہ کے رسول ہیں۔</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PAGE 5: URDU FONTS (EXISTING 9–10 + KIDS BOOK 11–16) -->
+  <section class="sheet">
+    <header class="sheet-header">
+      <div class="sheet-title">Urdu Kids Book &amp; School Textbook Fonts (9–16)</div>
+      <div class="sheet-meta">Page 5 / 6 — Dua 5 Translation</div>
+    </header>
+    <div class="font-list">
+      <div class="font-row">
+        <div class="font-label">9. Lateef (Soft Kids Naskh) <span class="tag">Existing</span></div>
+        <div class="sample-ur" style="font-family: 'Lateef', serif;">ترجمہ: اللہ کے سوا کوئی عبادت کے لائق نہیں، محمد اللہ کے رسول ہیں۔</div>
+      </div>
+      <div class="font-row">
+        <div class="font-label">10. Mirza (Storybook Naskh) <span class="tag">Existing</span></div>
+        <div class="sample-ur" style="font-family: 'Mirza', serif;">ترجمہ: اللہ کے سوا کوئی عبادت کے لائق نہیں، محمد اللہ کے رسول ہیں۔</div>
+      </div>
+      <div class="font-row">
+        <div class="font-label">11. PDMS Nastaliq Nafees (Urdu School Textbook) <span class="tag">Kids Book</span></div>
+        <div class="sample-ur" style="font-family: 'PDMS Nastaliq Nafees', serif;">ترجمہ: اللہ کے سوا کوئی عبادت کے لائق نہیں، محمد اللہ کے رسول ہیں۔</div>
+      </div>
+      <div class="font-row">
+        <div class="font-label">12. PDMS Jauhar Regular (Clear Kids Urdu Book) <span class="tag">Kids Book</span></div>
+        <div class="sample-ur" style="font-family: 'PDMS Jauhar Regular', serif;">ترجمہ: اللہ کے سوا کوئی عبادت کے لائق نہیں، محمد اللہ کے رسول ہیں۔</div>
+      </div>
+      <div class="font-row">
+        <div class="font-label">13. Harmattan (SIL Beginner Reader Naskh) <span class="tag">Kids Book</span></div>
+        <div class="sample-ur" style="font-family: 'Harmattan', serif;">ترجمہ: اللہ کے سوا کوئی عبادت کے لائق نہیں، محمد اللہ کے رسول ہیں۔</div>
+      </div>
+      <div class="font-row">
+        <div class="font-label">14. Scheherazade New (Traditional Book Naskh) <span class="tag">Kids Book</span></div>
+        <div class="sample-ur" style="font-family: 'Scheherazade New', serif;">ترجمہ: اللہ کے سوا کوئی عبادت کے لائق نہیں، محمد اللہ کے رسول ہیں۔</div>
+      </div>
+      <div class="font-row">
+        <div class="font-label">15. Amiri (Classic Islamic Book Naskh) <span class="tag">Kids Book</span></div>
+        <div class="sample-ur" style="font-family: 'Amiri', serif;">ترجمہ: اللہ کے سوا کوئی عبادت کے لائق نہیں، محمد اللہ کے رسول ہیں۔</div>
+      </div>
+      <div class="font-row">
+        <div class="font-label">16. Markazi Text (Clear Modern Book Naskh) <span class="tag">Kids Book</span></div>
+        <div class="sample-ur" style="font-family: 'Markazi Text', serif;">ترجمہ: اللہ کے سوا کوئی عبادت کے لائق نہیں، محمد اللہ کے رسول ہیں۔</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PAGE 6: URDU KIDS BOOK & SCHOOL TEXTBOOK FONTS (17–23) -->
+  <section class="sheet">
+    <header class="sheet-header">
+      <div class="sheet-title">Urdu Kids Book &amp; School Textbook Fonts (17–23)</div>
+      <div class="sheet-meta">Page 6 / 6 — Dua 5 Translation</div>
+    </header>
+    <div class="font-list">
+      <div class="font-row">
+        <div class="font-label">17. Baloo Bhaijaan 2 (Friendly Kids Picture-Book) <span class="tag">Kids Book</span></div>
+        <div class="sample-ur" style="font-family: 'Baloo Bhaijaan 2', sans-serif;">ترجمہ: اللہ کے سوا کوئی عبادت کے لائق نہیں، محمد اللہ کے رسول ہیں۔</div>
+      </div>
+      <div class="font-row">
+        <div class="font-label">18. Noto Sans Arabic (Simple Primary-School Read) <span class="tag">Kids Book</span></div>
+        <div class="sample-ur" style="font-family: 'Noto Sans Arabic', sans-serif;">ترجمہ: اللہ کے سوا کوئی عبادت کے لائق نہیں، محمد اللہ کے رسول ہیں۔</div>
+      </div>
+      <div class="font-row">
+        <div class="font-label">19. Nafees Web Naskh (Classic School Book Naskh) <span class="tag">Kids Book</span></div>
+        <div class="sample-ur" style="font-family: 'Nafees Web Naskh', serif;">ترجمہ: اللہ کے سوا کوئی عبادت کے لائق نہیں، محمد اللہ کے رسول ہیں۔</div>
+      </div>
+      <div class="font-row">
+        <div class="font-label">20. Fajer Noori Nastalique (Kids Urdu Nastaleeq) <span class="tag">Kids Book</span></div>
+        <div class="sample-ur" style="font-family: 'Fajer Noori Nastalique', serif;">ترجمہ: اللہ کے سوا کوئی عبادت کے لائق نہیں، محمد اللہ کے رسول ہیں۔</div>
+      </div>
+      <div class="font-row">
+        <div class="font-label">21. Pak Nastaleeq (Classic Urdu Textbook) <span class="tag">Kids Book</span></div>
+        <div class="sample-ur" style="font-family: 'Pak Nastaleeq', serif;">ترجمہ: اللہ کے سوا کوئی عبادت کے لائق نہیں، محمد اللہ کے رسول ہیں۔</div>
+      </div>
+      <div class="font-row">
+        <div class="font-label">22. Jameel Noori Nastaleeq Bold (High-Contrast Kids) <span class="tag">Kids Book</span></div>
+        <div class="sample-ur" style="font-family: 'Jameel Noori Nastaleeq Regular', serif; font-weight: 700;">ترجمہ: اللہ کے سوا کوئی عبادت کے لائق نہیں، محمد اللہ کے رسول ہیں۔</div>
+      </div>
+      <div class="font-row">
+        <div class="font-label">23. Harmattan Bold (Clear Bold Beginner Naskh) <span class="tag">Kids Book</span></div>
+        <div class="sample-ur" style="font-family: 'Harmattan', serif; font-weight: 700;">ترجمہ: اللہ کے سوا کوئی عبادت کے لائق نہیں، محمد اللہ کے رسول ہیں۔</div>
+      </div>
+    </div>
+  </section>
+</body>
+</html>

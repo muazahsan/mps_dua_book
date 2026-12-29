@@ -1,0 +1,231 @@
+{
+  "schemaVersion": 1,
+  "bookId": "ages-3-5-part-1",
+  "ageTier": "3-5",
+  "direction": "rtl",
+  "titleUr": "جماعتِ ابتدائیہ — پیاری دُعائیں",
+  "subtitleUr": "تصویر دیکھیں، سنیں اور پیار سے دُہرائیں",
+  "titleEn": "My Little Book of Duas",
+  "sourceNoteUr": "بہتر محمدی دُعائیں، پہلا حصہ (جماعتِ ابتدائیہ)",
+  "sourceNoteEn": "Based on Behtar Mohammadi Duain, Part 1",
+  "entries": [
+    {
+      "duaId": "eating",
+      "theme": { "main": "#e67e22", "dark": "#9a3412", "soft": "#fff7ed", "mid": "#fed7aa" },
+      "wardrobe": {
+        "gender": "boy",
+        "headwear": "cap-forehead-covered",
+        "outfit": "Cream modest jubba with soft mint-green knit prayer cap covering forehead hair"
+      },
+      "illustration": {
+        "alt": "4-year-old Muslim boy in a cream jubba and mint cap sitting on a floor mat, happily about to eat with his right hand",
+        "sceneBrief": "Single calm 2D storybook scene on warm cream background: boy alone (no girl) sitting on a neat dastarkhwan floor mat with fruit, flatbread, and water cup, raising right hand gently with a happy smile.",
+        "status": "placeholder"
+      },
+      "steps": [
+        { "ur": [{ "type": "ur", "text": "پہلے ہاتھ دھوئیں" }], "en": "Wash hands" },
+        {
+          "ur": [
+            { "type": "ar", "text": "بِسْمِ اللّٰهِ" },
+            { "type": "ur", "text": " پڑھیں" }
+          ],
+          "en": "Say Bismillah"
+        },
+        { "ur": [{ "type": "ur", "text": "دائیں ہاتھ سے کھائیں" }], "en": "Eat with right hand" }
+      ],
+      "play": {
+        "coloringId": "apple",
+        "promptUr": [
+          { "type": "ar", "text": "بِسْمِ اللّٰهِ" },
+          { "type": "ur", "text": " کہہ کر سیب میں پیارا رنگ بھریں!" }
+        ],
+        "promptEn": "Say Bismillah and color the apple!"
+      }
+    },
+    {
+      "duaId": "sneezing",
+      "theme": { "main": "#16a34a", "dark": "#166534", "soft": "#f0fdf4", "mid": "#bbf7d0" },
+      "wardrobe": {
+        "gender": "girl",
+        "headwear": "head-covered",
+        "outfit": "Pastel peach Indian cotton salwar kameez with matching pinned head dupatta"
+      },
+      "illustration": {
+        "alt": "4-year-old Muslim girl in pastel peach salwar kameez and head dupatta gently covering her nose with a soft tissue after sneezing",
+        "sceneBrief": "Single calm 2D storybook scene: girl alone (no boy) in a cozy bright room politely holding a soft tissue to her nose with a gentle, sweet expression.",
+        "status": "placeholder"
+      },
+      "steps": [
+        { "ur": [{ "type": "ur", "text": "جب چھینک آئے" }], "en": "When you sneeze" },
+        { "ur": [{ "type": "ur", "text": "رومال سے منہ ڈھانپیں" }], "en": "Cover with tissue" },
+        {
+          "ur": [
+            { "type": "ar", "text": "الْحَمْدُ لِلّٰهِ" },
+            { "type": "ur", "text": " کہیں" }
+          ],
+          "en": "Say Alhamdulillah"
+        }
+      ],
+      "play": {
+        "coloringId": "flower",
+        "promptUr": [
+          { "type": "ar", "text": "الْحَمْدُ لِلّٰهِ" },
+          { "type": "ur", "text": " کہہ کر پھول میں پیارا رنگ بھریں!" }
+        ],
+        "promptEn": "Say Alhamdulillah and color the flower!"
+      }
+    },
+    {
+      "duaId": "meeting",
+      "theme": { "main": "#2563eb", "dark": "#1e40af", "soft": "#eff6ff", "mid": "#bfdbfe" },
+      "wardrobe": {
+        "gender": "boy",
+        "headwear": "no-cap",
+        "outfit": "Sky-blue modest kurta-pyjama, neat short hair, no prayer cap"
+      },
+      "illustration": {
+        "alt": "4-year-old Muslim boy in sky-blue kurta-pyjama without cap smiling warmly and shaking right hands with another boy on a sunny garden path",
+        "sceneBrief": "Single calm 2D storybook scene: two little boys (boy-only scene, no girl) on a sunny garden path smiling warmly and shaking right hands politely.",
+        "status": "placeholder"
+      },
+      "steps": [
+        { "ur": [{ "type": "ur", "text": "مسکرائیں" }], "en": "Smile warmly" },
+        {
+          "ur": [
+            { "type": "ur", "text": "پہلے " },
+            { "type": "ar", "text": "السَّلَامُ عَلَيْكُمْ" },
+            { "type": "ur", "text": " کہیں" }
+          ],
+          "en": "Say Salam first"
+        },
+        { "ur": [{ "type": "ur", "text": "مصافحہ کریں" }], "en": "Shake hands nicely" }
+      ],
+      "play": {
+        "coloringId": "butterfly",
+        "promptUr": [
+          { "type": "ar", "text": "السَّلَامُ عَلَيْكُمْ" },
+          { "type": "ur", "text": " کہہ کر تتلی میں پیارا رنگ بھریں!" }
+        ],
+        "promptEn": "Say Assalamu Alaikum and color the butterfly!"
+      }
+    },
+    {
+      "duaId": "knowledge",
+      "theme": { "main": "#7c3aed", "dark": "#5b21b6", "soft": "#f5f3ff", "mid": "#ddd6fe" },
+      "wardrobe": {
+        "gender": "girl",
+        "headwear": "head-covered",
+        "outfit": "Soft lavender Indian long kurti with white churidar and matching lavender head dupatta"
+      },
+      "illustration": {
+        "alt": "4-year-old Muslim girl in lavender kurti and head dupatta sitting at a wooden desk raising both hands in dua over an open picture book",
+        "sceneBrief": "Single calm 2D storybook scene: girl alone (no boy) at a tidy wooden study desk with an open colorful picture book, peacefully raising both hands to make dua with a gentle smile.",
+        "status": "placeholder"
+      },
+      "steps": [
+        { "ur": [{ "type": "ur", "text": "کتاب کھولیں" }], "en": "Open your book" },
+        {
+          "ur": [
+            { "type": "ar", "text": "رَبِّ زِدْنِي عِلْمًا" },
+            { "type": "ur", "text": " پڑھیں" }
+          ],
+          "en": "Say the dua"
+        },
+        { "ur": [{ "type": "ur", "text": "خوشی سے سیکھیں" }], "en": "Learn happily" }
+      ],
+      "play": {
+        "coloringId": "book",
+        "promptUr": [
+          { "type": "ar", "text": "رَبِّ زِدْنِي عِلْمًا" },
+          { "type": "ur", "text": " پڑھ کر کتاب میں پیارا رنگ بھریں!" }
+        ],
+        "promptEn": "Say the dua and color the open book!"
+      }
+    },
+    {
+      "duaId": "kalima",
+      "theme": { "main": "#d97706", "dark": "#92400e", "soft": "#fffbeb", "mid": "#fde68a" },
+      "wardrobe": {
+        "gender": "boy",
+        "headwear": "cap-forehead-covered",
+        "outfit": "Sage-green full-sleeve modest shirt, beige trousers, and white embroidered prayer cap covering forehead hair"
+      },
+      "illustration": {
+        "alt": "4-year-old Muslim boy in sage-green full-sleeve shirt and white prayer cap standing outdoors looking in wonder at the sun, trees, and birds",
+        "sceneBrief": "Single calm 2D storybook scene: boy alone (no girl) in a sunlit meadow pointing gently up at Allah's creation (warm sun, green tree, blue birds) with a joyful, peaceful face.",
+        "status": "placeholder"
+      },
+      "steps": [
+        { "ur": [{ "type": "ur", "text": "اللہ نے سب بنایا" }], "en": "Allah made everything" },
+        { "ur": [{ "type": "ur", "text": "نبی ﷺ نے سکھایا" }], "en": "Prophet (PBUH) taught us" },
+        { "ur": [{ "type": "ur", "text": "دل سے کلمہ پڑھیں" }], "en": "Say the Kalima" }
+      ],
+      "play": {
+        "coloringId": "sun",
+        "promptUr": [
+          { "type": "ur", "text": "کلمۂ طیبہ پڑھ کر مسکراتے سورج میں رنگ بھریں!" }
+        ],
+        "promptEn": "Recite the Kalima and color the smiling sun!"
+      }
+    },
+    {
+      "duaId": "sleeping",
+      "theme": { "main": "#4f46e5", "dark": "#3730a3", "soft": "#eef2ff", "mid": "#c7d2fe" },
+      "wardrobe": {
+        "gender": "girl",
+        "headwear": "head-covered",
+        "outfit": "Cozy pastel-yellow Indian cotton kurta-pyjama with soft matching cotton headscarf covering hair"
+      },
+      "illustration": {
+        "alt": "4-year-old Muslim girl in pastel-yellow cotton kurta-pyjama and headscarf lying peacefully on her right side under a starry blanket with a crescent moon outside the window",
+        "sceneBrief": "Single calm 2D storybook scene: girl alone (no boy) tucked neatly on her right side with right hand under right cheek, soft smile, starry quilt, crescent moon visible in bedroom window.",
+        "status": "placeholder"
+      },
+      "steps": [
+        { "ur": [{ "type": "ur", "text": "بستر 3 بار جھاڑیں" }], "en": "Dust bed 3 times" },
+        { "ur": [{ "type": "ur", "text": "دائیں کروٹ لیٹیں" }], "en": "Lie on right side" },
+        { "ur": [{ "type": "ur", "text": "سونے کی دُعا پڑھیں" }], "en": "Say bedtime dua" }
+      ],
+      "play": {
+        "coloringId": "moon",
+        "promptUr": [
+          { "type": "ur", "text": "سونے کی دُعا پڑھ کر چاند اور ستاروں میں رنگ بھریں!" }
+        ],
+        "promptEn": "Say the bedtime dua and color the moon and stars!"
+      }
+    },
+    {
+      "duaId": "leaving",
+      "theme": { "main": "#e11d48", "dark": "#9f1239", "soft": "#fff1f2", "mid": "#fecdd3" },
+      "wardrobe": {
+        "gender": "boy",
+        "headwear": "no-cap",
+        "outfit": "Modest teal-and-cream striped cotton t-shirt with loose navy trousers, neat short hair, no cap"
+      },
+      "illustration": {
+        "alt": "4-year-old Muslim boy in modest teal-and-cream t-shirt and navy trousers without cap wearing shoes and backpack, pausing calmly at the front doorway to say Bismillah",
+        "sceneBrief": "Single calm 2D storybook scene: boy alone (no girl) at a bright sunny doorway wearing shoes and a small backpack, pausing calmly with a happy smile before stepping out.",
+        "status": "placeholder"
+      },
+      "steps": [
+        { "ur": [{ "type": "ur", "text": "جوتے پہنیں" }], "en": "Wear shoes" },
+        {
+          "ur": [
+            { "type": "ar", "text": "بِسْمِ اللّٰهِ" },
+            { "type": "ur", "text": " پڑھیں" }
+          ],
+          "en": "Say Bismillah"
+        },
+        { "ur": [{ "type": "ur", "text": "محفوظ باہر نکلیں" }], "en": "Step out safely" }
+      ],
+      "play": {
+        "coloringId": "house",
+        "promptUr": [
+          { "type": "ar", "text": "بِسْمِ اللّٰهِ" },
+          { "type": "ur", "text": " کہہ کر پیارے گھر میں رنگ بھریں!" }
+        ],
+        "promptEn": "Say Bismillah and color the friendly house!"
+      }
+    }
+  ]
+}

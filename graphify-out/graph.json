@@ -1,0 +1,600 @@
+{
+  "nodes": [
+    {
+      "id": "file::render",
+      "label": "render.js",
+      "fileType": "code",
+      "sourceFile": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js",
+      "sourceLocation": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js:1"
+    },
+    {
+      "id": "render::learnpageno",
+      "label": "learnPageNo",
+      "fileType": "code",
+      "sourceFile": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js",
+      "sourceLocation": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js:21"
+    },
+    {
+      "id": "render::playpageno",
+      "label": "playPageNo",
+      "fileType": "code",
+      "sourceFile": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js",
+      "sourceLocation": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js:22"
+    },
+    {
+      "id": "render::pagenumbers",
+      "label": "pageNumbers",
+      "fileType": "code",
+      "sourceFile": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js",
+      "sourceLocation": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js:25"
+    },
+    {
+      "id": "render::esc",
+      "label": "esc",
+      "fileType": "code",
+      "sourceFile": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js",
+      "sourceLocation": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js:36"
+    },
+    {
+      "id": "render::themeclass",
+      "label": "themeClass",
+      "fileType": "code",
+      "sourceFile": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js",
+      "sourceLocation": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js:42"
+    },
+    {
+      "id": "render::countlabel",
+      "label": "countLabel",
+      "fileType": "code",
+      "sourceFile": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js",
+      "sourceLocation": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js:45"
+    },
+    {
+      "id": "render::imageframe",
+      "label": "imageFrame",
+      "fileType": "code",
+      "sourceFile": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js",
+      "sourceLocation": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js:54"
+    },
+    {
+      "id": "render::themecss",
+      "label": "themeCss",
+      "fileType": "code",
+      "sourceFile": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js",
+      "sourceLocation": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js:61"
+    },
+    {
+      "id": "render::rays",
+      "label": "rays",
+      "fileType": "code",
+      "sourceFile": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js",
+      "sourceLocation": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js:91"
+    },
+    {
+      "id": "render::star",
+      "label": "star",
+      "fileType": "code",
+      "sourceFile": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js",
+      "sourceLocation": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js:106"
+    },
+    {
+      "id": "render::rendercolorsvg",
+      "label": "renderColorSvg",
+      "fileType": "code",
+      "sourceFile": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js",
+      "sourceLocation": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js:227"
+    },
+    {
+      "id": "render::pencilwitharrow",
+      "label": "pencilWithArrow",
+      "fileType": "code",
+      "sourceFile": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js",
+      "sourceLocation": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js:256"
+    },
+    {
+      "id": "render::renderheader",
+      "label": "renderHeader",
+      "fileType": "code",
+      "sourceFile": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js",
+      "sourceLocation": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js:276"
+    },
+    {
+      "id": "render::rendersteps",
+      "label": "renderSteps",
+      "fileType": "code",
+      "sourceFile": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js",
+      "sourceLocation": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js:286"
+    },
+    {
+      "id": "render::renderhero",
+      "label": "renderHero",
+      "fileType": "code",
+      "sourceFile": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js",
+      "sourceLocation": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js:304"
+    },
+    {
+      "id": "render::renderduacard",
+      "label": "renderDuaCard",
+      "fileType": "code",
+      "sourceFile": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js",
+      "sourceLocation": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js:316"
+    },
+    {
+      "id": "render::renderfooter",
+      "label": "renderFooter",
+      "fileType": "code",
+      "sourceFile": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js",
+      "sourceLocation": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js:336"
+    },
+    {
+      "id": "render::renderkalimapartscard",
+      "label": "renderKalimaPartsCard",
+      "fileType": "code",
+      "sourceFile": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js",
+      "sourceLocation": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js:343"
+    },
+    {
+      "id": "render::renderscenelearnpage",
+      "label": "renderSceneLearnPage",
+      "fileType": "code",
+      "sourceFile": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js",
+      "sourceLocation": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js:373"
+    },
+    {
+      "id": "render::renderleavingdoorcard",
+      "label": "renderLeavingDoorCard",
+      "fileType": "code",
+      "sourceFile": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js",
+      "sourceLocation": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js:425"
+    },
+    {
+      "id": "render::renderlearnpage",
+      "label": "renderLearnPage",
+      "fileType": "code",
+      "sourceFile": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js",
+      "sourceLocation": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js:448"
+    },
+    {
+      "id": "render::renderhabitcard",
+      "label": "renderHabitCard",
+      "fileType": "code",
+      "sourceFile": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js",
+      "sourceLocation": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js:504"
+    },
+    {
+      "id": "render::renderhabitpick",
+      "label": "renderHabitPick",
+      "fileType": "code",
+      "sourceFile": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js",
+      "sourceLocation": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js:515"
+    },
+    {
+      "id": "render::rendercolorcard",
+      "label": "renderColorCard",
+      "fileType": "code",
+      "sourceFile": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js",
+      "sourceLocation": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js:529"
+    },
+    {
+      "id": "render::renderstarbar",
+      "label": "renderStarBar",
+      "fileType": "code",
+      "sourceFile": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js",
+      "sourceLocation": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js:543"
+    },
+    {
+      "id": "render::renderkalimacreationpick",
+      "label": "renderKalimaCreationPick",
+      "fileType": "code",
+      "sourceFile": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js",
+      "sourceLocation": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js:566"
+    },
+    {
+      "id": "render::rendersleepingskyplay",
+      "label": "renderSleepingSkyPlay",
+      "fileType": "code",
+      "sourceFile": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js",
+      "sourceLocation": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js:648"
+    },
+    {
+      "id": "render::renderleavingpathplay",
+      "label": "renderLeavingPathPlay",
+      "fileType": "code",
+      "sourceFile": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js",
+      "sourceLocation": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js:705"
+    },
+    {
+      "id": "render::renderplaypage",
+      "label": "renderPlayPage",
+      "fileType": "code",
+      "sourceFile": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js",
+      "sourceLocation": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js:736"
+    },
+    {
+      "id": "render::renderallduapages",
+      "label": "renderAllDuaPages",
+      "fileType": "code",
+      "sourceFile": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js",
+      "sourceLocation": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js:763"
+    },
+    {
+      "id": "render::rendertoc",
+      "label": "renderToc",
+      "fileType": "code",
+      "sourceFile": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js",
+      "sourceLocation": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js:780"
+    },
+    {
+      "id": "render::renderreferencespage",
+      "label": "renderReferencesPage",
+      "fileType": "code",
+      "sourceFile": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js",
+      "sourceLocation": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js:801"
+    },
+    {
+      "id": "render::attachimagefallbacks",
+      "label": "attachImageFallbacks",
+      "fileType": "code",
+      "sourceFile": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js",
+      "sourceLocation": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js:853"
+    },
+    {
+      "id": "render::mountbook",
+      "label": "mountBook",
+      "fileType": "code",
+      "sourceFile": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js",
+      "sourceLocation": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js:862"
+    },
+    {
+      "id": "file::duas",
+      "label": "duas.js",
+      "fileType": "code",
+      "sourceFile": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/duas.js",
+      "sourceLocation": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/duas.js:1"
+    },
+    {
+      "id": "file::create_dua02_3step",
+      "label": "create_dua02_3step.py",
+      "fileType": "code",
+      "sourceFile": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/scripts/create_dua02_3step.py",
+      "sourceLocation": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/scripts/create_dua02_3step.py:1"
+    },
+    {
+      "id": "create_dua02_3step::draw_dots",
+      "label": "draw_dots",
+      "fileType": "code",
+      "sourceFile": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/scripts/create_dua02_3step.py",
+      "sourceLocation": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/scripts/create_dua02_3step.py:98"
+    },
+    {
+      "id": "file::compose_dua02",
+      "label": "compose_dua02.py",
+      "fileType": "code",
+      "sourceFile": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/scripts/compose_dua02.py",
+      "sourceLocation": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/scripts/compose_dua02.py:1"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file::render",
+      "target": "render::learnpageno",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js",
+      "sourceLocation": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js:21",
+      "weight": 1
+    },
+    {
+      "source": "file::render",
+      "target": "render::playpageno",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js",
+      "sourceLocation": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js:22",
+      "weight": 1
+    },
+    {
+      "source": "file::render",
+      "target": "render::pagenumbers",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js",
+      "sourceLocation": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js:25",
+      "weight": 1
+    },
+    {
+      "source": "file::render",
+      "target": "render::esc",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js",
+      "sourceLocation": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js:36",
+      "weight": 1
+    },
+    {
+      "source": "file::render",
+      "target": "render::themeclass",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js",
+      "sourceLocation": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js:42",
+      "weight": 1
+    },
+    {
+      "source": "file::render",
+      "target": "render::countlabel",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js",
+      "sourceLocation": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js:45",
+      "weight": 1
+    },
+    {
+      "source": "file::render",
+      "target": "render::imageframe",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js",
+      "sourceLocation": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js:54",
+      "weight": 1
+    },
+    {
+      "source": "file::render",
+      "target": "render::themecss",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js",
+      "sourceLocation": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js:61",
+      "weight": 1
+    },
+    {
+      "source": "file::render",
+      "target": "render::rays",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js",
+      "sourceLocation": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js:91",
+      "weight": 1
+    },
+    {
+      "source": "file::render",
+      "target": "render::star",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js",
+      "sourceLocation": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js:106",
+      "weight": 1
+    },
+    {
+      "source": "file::render",
+      "target": "render::rendercolorsvg",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js",
+      "sourceLocation": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js:227",
+      "weight": 1
+    },
+    {
+      "source": "file::render",
+      "target": "render::pencilwitharrow",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js",
+      "sourceLocation": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js:256",
+      "weight": 1
+    },
+    {
+      "source": "file::render",
+      "target": "render::renderheader",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js",
+      "sourceLocation": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js:276",
+      "weight": 1
+    },
+    {
+      "source": "file::render",
+      "target": "render::rendersteps",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js",
+      "sourceLocation": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js:286",
+      "weight": 1
+    },
+    {
+      "source": "file::render",
+      "target": "render::renderhero",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js",
+      "sourceLocation": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js:304",
+      "weight": 1
+    },
+    {
+      "source": "file::render",
+      "target": "render::renderduacard",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js",
+      "sourceLocation": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js:316",
+      "weight": 1
+    },
+    {
+      "source": "file::render",
+      "target": "render::renderfooter",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js",
+      "sourceLocation": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js:336",
+      "weight": 1
+    },
+    {
+      "source": "file::render",
+      "target": "render::renderkalimapartscard",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js",
+      "sourceLocation": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js:343",
+      "weight": 1
+    },
+    {
+      "source": "file::render",
+      "target": "render::renderscenelearnpage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js",
+      "sourceLocation": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js:373",
+      "weight": 1
+    },
+    {
+      "source": "file::render",
+      "target": "render::renderleavingdoorcard",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js",
+      "sourceLocation": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js:425",
+      "weight": 1
+    },
+    {
+      "source": "file::render",
+      "target": "render::renderlearnpage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js",
+      "sourceLocation": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js:448",
+      "weight": 1
+    },
+    {
+      "source": "file::render",
+      "target": "render::renderhabitcard",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js",
+      "sourceLocation": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js:504",
+      "weight": 1
+    },
+    {
+      "source": "file::render",
+      "target": "render::renderhabitpick",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js",
+      "sourceLocation": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js:515",
+      "weight": 1
+    },
+    {
+      "source": "file::render",
+      "target": "render::rendercolorcard",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js",
+      "sourceLocation": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js:529",
+      "weight": 1
+    },
+    {
+      "source": "file::render",
+      "target": "render::renderstarbar",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js",
+      "sourceLocation": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js:543",
+      "weight": 1
+    },
+    {
+      "source": "file::render",
+      "target": "render::renderkalimacreationpick",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js",
+      "sourceLocation": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js:566",
+      "weight": 1
+    },
+    {
+      "source": "file::render",
+      "target": "render::rendersleepingskyplay",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js",
+      "sourceLocation": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js:648",
+      "weight": 1
+    },
+    {
+      "source": "file::render",
+      "target": "render::renderleavingpathplay",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js",
+      "sourceLocation": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js:705",
+      "weight": 1
+    },
+    {
+      "source": "file::render",
+      "target": "render::renderplaypage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js",
+      "sourceLocation": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js:736",
+      "weight": 1
+    },
+    {
+      "source": "file::render",
+      "target": "render::renderallduapages",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js",
+      "sourceLocation": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js:763",
+      "weight": 1
+    },
+    {
+      "source": "file::render",
+      "target": "render::rendertoc",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js",
+      "sourceLocation": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js:780",
+      "weight": 1
+    },
+    {
+      "source": "file::render",
+      "target": "render::renderreferencespage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js",
+      "sourceLocation": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js:801",
+      "weight": 1
+    },
+    {
+      "source": "file::render",
+      "target": "render::attachimagefallbacks",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js",
+      "sourceLocation": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js:853",
+      "weight": 1
+    },
+    {
+      "source": "file::render",
+      "target": "render::mountbook",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js",
+      "sourceLocation": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/render.js:862",
+      "weight": 1
+    },
+    {
+      "source": "file::create_dua02_3step",
+      "target": "create_dua02_3step::draw_dots",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/scripts/create_dua02_3step.py",
+      "sourceLocation": "/home/muaz/MAP/02-Clients/01-MPS-school/01-dua/dua-v2/scripts/create_dua02_3step.py:98",
+      "weight": 1
+    }
+  ],
+  "metadata": {
+    "files": 69,
+    "nodes": 39,
+    "edges": 35,
+    "builtAt": "2026-12-14T05:49:48.451Z"
+  }
+}

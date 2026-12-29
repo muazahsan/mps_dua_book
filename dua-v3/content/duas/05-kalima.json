@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "kalima",
+  "ageTier": "3-5",
+  "category": "aqeedah",
+  "countLabel": {
+    "ur": "نمبر",
+    "en": "Item"
+  },
+  "title": {
+    "ur": [{ "type": "ur", "text": "کلمۂ طیبہ" }],
+    "en": "Kalima Tayyibah"
+  },
+  "arabic": "لَا إِلَٰهَ إِلَّا اللّٰهُ، مُحَمَّدٌ رَّسُولُ اللّٰهِ",
+  "transliteration": "La i-la-ha il-lal-lah, Mu-ham-ma-dur Ra-su-lul-lah",
+  "translation": {
+    "ur": [{ "type": "ur", "text": "اللہ کے سوا کوئی عبادت کے لائق نہیں، محمد اللہ کے رسول ہیں۔" }],
+    "en": "There is no god worthy of worship except Allah, and Muhammad is the Messenger of Allah."
+  },
+  "reference": {
+    "ur": "(ماخوذ از بخاری، حدیث 8)",
+    "en": "(Adapted from Sahih al-Bukhari, Hadith 8)"
+  },
+  "contextNote": {
+    "ur": [{ "type": "ur", "text": "(یہ دُعا تو نہیں لیکن ہمارا بنیادی عقیدہ ہے)" }],
+    "en": "Our Foundational Belief"
+  }
+}
